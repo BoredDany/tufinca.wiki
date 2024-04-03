@@ -2,8 +2,6 @@
 
 ## Equipo
 
-Listado de los miembros del equipo, roles y responsabilidades, y cómo contactarlos.
-
 - Daniela Martinez (Desarrolladora)
 - Sebastian Galindo (Desarrollador)
 - Matias Gonzales (Desarrollador)
