@@ -23,7 +23,7 @@ Esta wiki sirve como centro de documentación para el Sistema de Arrendamiento d
 - Docker
 - Jenkins
 
-# Cómo Funciona el Sistema de Arrendamiento de Fincas
+## Cómo Funciona el Sistema de Arrendamiento de Fincas
 
 El Sistema de Arrendamiento de Fincas es una plataforma web que conecta a propietarios de fincas con inquilinos, facilitando el proceso de arrendamiento de propiedades rurales.
 
@@ -53,4 +53,3 @@ El Sistema de Arrendamiento de Fincas es una plataforma web que conecta a propie
 - Todas las transacciones y comunicaciones se realizan de forma segura dentro de la plataforma.
 
 Este sistema busca hacer el arrendamiento de fincas rurales más accesible, eficiente y seguro para todos los involucrados.
-
